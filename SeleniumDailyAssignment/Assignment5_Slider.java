@@ -20,7 +20,7 @@ public class Assignment5_Slider {
 		WebElement left=driver.findElement(By.className("thumb-left"));
 		WebElement right=driver.findElement(By.className("thumb-right"));
 		
-		for (int i=1; i<=30;i++) 
+		for (int i=1; i<=50;i++) 
 			left.sendKeys(Keys.ARROW_RIGHT);
 			
 			Thread.sleep(2000);
